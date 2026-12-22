@@ -125,7 +125,7 @@ https://dev.to/envoy_/150-badges-for-github-pnk
 
 🚀 **Applications:** 5G FWA & Private Networks, Near-RT RIC xApp development, real-time SLA degradation detection
 
-🔗 [![Project](https:////img.shields.io/badge/Project-E2SM KPM Telemetry & SLA Lab-Repo-orange?style=for-the-badge)](https://github.com/alfecjo/openran-kpm-telemetry-lab)
+🔗 [![Project](https://img.shields.io/badge/Project-E2SM KPM Telemetry & SLA Lab-Repo-orange?style=for-the-badge)](https://github.com/alfecjo/openran-kpm-telemetry-lab)
 
 --- 
 
