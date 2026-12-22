@@ -116,6 +116,17 @@ https://dev.to/envoy_/150-badges-for-github-pnk
 
 "☕ Entusiasta técnico por saber como as coisas funcionam. Atuo na intersecção entre Mecânica, Eletroeletrônica e Informática. Com sólida formação (técnico, tecnólogo, engenheiro e lato sensu), foco no desenvolvimento de software/hardware para projetos multidisciplinares, unindo teoria e prática."
 
+---
+
+### 📡 Open RAN Near-RT RIC — E2SM-KPM Telemetry & SLA Lab
+- End-to-end Open RAN observability and QoS/SLA monitoring lab running natively on ARM64 (Raspberry Pi 5), extracting real-time per-UE throughput KPIs (`DRB.UEThpDl` / `Ul`) over the open E2 interface.
+
+🛠 **Technologies:** C++17 (FlexRIC SDK, E2SM-KPM, libcurl), Java 21 (Spring Boot 3.4, Virtual Threads, SSE), Angular 22 (Signals), ARM64 Linux
+
+🚀 **Applications:** 5G FWA & Private Networks, Near-RT RIC xApp development, real-time SLA degradation detection
+
+🔗 [![Project](https://shields.io)](https://github.com/alfecjo/openran-kpm-telemetry-lab)
+
 --- 
 
 ### 🔌 Microcontrollers & IoT Devices
