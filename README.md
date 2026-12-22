@@ -136,7 +136,7 @@ https://dev.to/envoy_/150-badges-for-github-pnk
 
 📡 **Applications:** Automation, sensor systems, industrial interfaces, MVPs
 
-🔗 [![Project](https://img.shields.io/badge/Project-E2SM_KPM_Telemetry_%26_SLA_Lab-orange?style=for-the-badge)](https://github.com/alfecjo/openran-kpm-telemetry-lab)
+🔗 [![Project](https://img.shields.io/badge/Project-Raspberry_Pi_Pico_W-darkblue?style=for-the-badge)](https://github.com/alfecjo/picodevfirmware)
 
 <!--https://github.com/alfecjo/picodevfirmware-->
 
